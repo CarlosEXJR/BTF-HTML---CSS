@@ -1,0 +1,35 @@
+.geral {
+    display: flex;
+    gap: 20px; /* Espaço entre a imagem e o texto */
+    background-color: aqua;
+}
+
+.foto img {
+    width: 250px;
+    height: 250px;
+}
+
+.texto {
+    display: flex;
+    flex-direction: column; /* Título em cima, nome embaixo */
+    justify-content: flex-start;
+    margin: 0;
+    height: 250px;
+}
+
+/* Agora sim as regras para h1 e p funcionam */
+.texto h1 {
+    margin-top: 0px;
+}
+
+.texto p {
+    margin: 0; /* Remove margens para ficar mais limpo */
+    text-align: left;
+}
+
+.nova{
+    background-color: rgb(40, 72, 75);
+    width: 75%;
+    height: 900px;
+
+}
